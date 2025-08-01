@@ -1,0 +1,27 @@
+node_modules
+.env
+yarn.lock
+.DS_Store
+*.log
+coverage
+build
+dist
+package-lock.json
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+/.vscode
+.idea
+
+# yarn 3 : https://yarnpkg.com/getting-started/qa#which-files-should-be-gitignored
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
